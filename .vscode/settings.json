@@ -1,0 +1,5 @@
+{
+  "java.project.sourcePaths": ["Momentum/src", "Momentum/test"],
+  "java.project.referencedLibraries": ["Momentum/lib/**/*.jar"],
+  "java.project.outputPath": "Momentum/build/vscode"
+}
