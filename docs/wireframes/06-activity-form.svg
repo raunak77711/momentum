@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="922" viewBox="0 0 1240 922">
+<title>Momentum wireframe: activity form</title>
+<rect x="0" y="0" width="1240" height="922" fill="#FAFAFA"/>
+<text x="20" y="28" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#121212" text-anchor="start">Wireframe 06: New / edit activity form (modal dialog)</text>
+<text x="20" y="48" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Momentum wireframe, low fidelity. Grey bars stand for text; numbers refer to the notes below.</text>
+<rect x="20" y="64" width="1200" height="680" rx="8" fill="#EDEDED" stroke="#BDBDBD" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="40" y="90" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start" font-style="italic">(the main window, dimmed behind the dialog)</text>
+<rect x="380" y="84" width="480" height="640" rx="8" fill="#FFFFFF" stroke="#121212" stroke-width="1.6"/>
+<line x1="380" y1="114" x2="860" y2="114" stroke="#121212" stroke-width="1.2"/>
+<rect x="392" y="93" width="12" height="12" rx="3" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="412" y="104" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500" fill="#121212" text-anchor="start">New activity</text>
+<text x="844" y="104" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="500" fill="#737373" text-anchor="end">_   []   X</text>
+<text x="408" y="158" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#121212" text-anchor="start">New activity</text>
+<text x="408" y="180" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Record something you did or plan to do.</text>
+<text x="408" y="206" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#121212" text-anchor="start">Title</text>
+<rect x="408" y="214" width="424" height="34" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="420" y="235.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">e.g. Revise binary search trees</text>
+<text x="408" y="276" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#121212" text-anchor="start">Description (optional)</text>
+<rect x="408" y="284" width="424" height="80" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<rect x="408" y="400" width="204.0" height="34" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="420" y="421.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Personal Development</text>
+<text x="600.0" y="421.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="end">v</text>
+<text x="408" y="392" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#121212" text-anchor="start">Category</text>
+<rect x="628.0" y="400" width="204.0" height="34" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="640.0" y="421.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">No goal</text>
+<text x="820.0" y="421.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="end">v</text>
+<text x="628.0" y="392" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#121212" text-anchor="start">Goal (optional)</text>
+<text x="408" y="462" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#121212" text-anchor="start">Date</text>
+<rect x="408" y="470" width="204.0" height="34" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="420" y="491.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">2026-12-22</text>
+<text x="600.0" y="491.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="end">(cal)</text>
+<text x="408" y="520" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">YYYY-MM-DD</text>
+<text x="628.0" y="462" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#121212" text-anchor="start">Duration</text>
+<rect x="628.0" y="470" width="204.0" height="34" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="640.0" y="491.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">abc</text>
+<text x="820.0" y="491.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="end">minutes</text>
+<text x="628.0" y="520" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#121212" text-anchor="start" font-style="italic">Duration must be a valid non-negative</text>
+<text x="628.0" y="534" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#121212" text-anchor="start" font-style="italic">whole number of minutes, for example 45.</text>
+<text x="408" y="566" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#121212" text-anchor="start">Priority</text>
+<rect x="408" y="574" width="214" height="32" rx="7" fill="#F5F5F5" stroke="#F5F5F5" stroke-width="1.2"/>
+<text x="444.0" y="594.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="middle">Low</text>
+<rect x="476" y="577" width="78" height="26" rx="5" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="515.0" y="594.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#121212" text-anchor="middle">Medium</text>
+<text x="586.0" y="594.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="middle">High</text>
+<text x="628.0" y="566" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#121212" text-anchor="start">Status</text>
+<rect x="628.0" y="574" width="208" height="32" rx="7" fill="#F5F5F5" stroke="#F5F5F5" stroke-width="1.2"/>
+<rect x="632.0" y="577" width="60" height="26" rx="5" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="662.0" y="594.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#121212" text-anchor="middle">Planned</text>
+<text x="728.0" y="594.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="middle">In Progress</text>
+<text x="798.0" y="594.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="middle">Completed</text>
+<text x="408" y="680" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">Ctrl+Enter to save - Esc to cancel</text>
+<rect x="630" y="660" width="90" height="34" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="675.0" y="681.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#121212" text-anchor="middle">Cancel</text>
+<rect x="730" y="660" width="102" height="34" rx="6" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="781.0" y="681.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#FFFFFF" text-anchor="middle">Add activity</text>
+<circle cx="364" cy="231" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="364" y="235.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<circle cx="364" cy="417" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="364" y="421.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<circle cx="364" cy="487" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="364" y="491.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<circle cx="876" cy="527" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="876" y="531.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<circle cx="364" cy="590" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="364" y="594.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<circle cx="876" cy="677" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="876" y="681.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="20" y="774" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#121212">Notes</text>
+<circle cx="31" cy="792" r="9" fill="#121212"/>
+<text x="31" y="796" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="48" y="796" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Required title; cleaned of extra spaces; at most 80 characters.</text>
+<circle cx="31" cy="814" r="9" fill="#121212"/>
+<text x="31" y="818" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="48" y="818" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Category and optional goal chosen from lists, so references are always valid.</text>
+<circle cx="31" cy="836" r="9" fill="#121212"/>
+<text x="31" y="840" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="48" y="840" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Date typed as YYYY-MM-DD or picked from a calendar (Alt+Down); 2000-01-01 to one year ahead.</text>
+<circle cx="31" cy="858" r="9" fill="#121212"/>
+<text x="31" y="862" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="48" y="862" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Inline error under the field (example: NumberFormatException for 'abc'); nothing is saved.</text>
+<circle cx="31" cy="880" r="9" fill="#121212"/>
+<text x="31" y="884" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="48" y="884" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Priority and status as segmented choices; a completed activity cannot be dated in the future.</text>
+<circle cx="31" cy="902" r="9" fill="#121212"/>
+<text x="31" y="906" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="48" y="906" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Saving validates every field first; the same dialog edits an existing activity ('Save changes').</text>
+</svg>

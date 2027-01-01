@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="716" viewBox="0 0 1240 716">
+<title>Momentum wireframe: screen flow</title>
+<rect x="0" y="0" width="1240" height="716" fill="#FAFAFA"/>
+<text x="20" y="28" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#121212" text-anchor="start">Wireframe 00: Screen flow</text>
+<text x="20" y="48" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Momentum wireframe, low fidelity. Grey bars stand for text; numbers refer to the notes below.</text>
+<rect x="60" y="120" width="170" height="56" rx="8" fill="#FFFFFF" stroke="#121212" stroke-width="1.4"/>
+<text x="145.0" y="145" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#121212" text-anchor="middle">Sign in</text>
+<text x="145.0" y="163" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="middle">01</text>
+<rect x="60" y="260" width="170" height="56" rx="8" fill="#FFFFFF" stroke="#121212" stroke-width="1.4"/>
+<text x="145.0" y="285" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#121212" text-anchor="middle">Create account</text>
+<text x="145.0" y="303" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="middle">02</text>
+<line x1="120" y1="176" x2="120" y2="260" stroke="#121212" stroke-width="1.4"/>
+<path d="M116.5,251.7 L120,260 L123.5,251.7" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="222" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="end">Create an account</text>
+<line x1="170" y1="260" x2="170" y2="176" stroke="#121212" stroke-width="1.4"/>
+<path d="M173.5,184.3 L170,176 L166.5,184.3" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="178" y="222" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">Sign in</text>
+<rect x="330" y="190" width="190" height="56" rx="8" fill="#121212" stroke="#121212" stroke-width="1.4"/>
+<text x="425.0" y="215" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">App shell</text>
+<text x="425.0" y="233" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#D9D9D9" text-anchor="middle">sidebar + page</text>
+<line x1="230" y1="148" x2="330" y2="205" stroke="#121212" stroke-width="1.4"/>
+<path d="M321.1,203.9 L330,205 L324.5,197.9" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="286.0" y="170.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">signed in</text>
+<line x1="230" y1="288" x2="330" y2="232" stroke="#121212" stroke-width="1.4"/>
+<path d="M324.5,239.1 L330,232 L321.1,233.0" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="286.0" y="254.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">registered</text>
+<rect x="640" y="80" width="170" height="56" rx="8" fill="#FFFFFF" stroke="#121212" stroke-width="1.4"/>
+<text x="725.0" y="105" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#121212" text-anchor="middle">Home</text>
+<text x="725.0" y="123" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="middle">03   Ctrl+1</text>
+<line x1="520" y1="218" x2="640" y2="108" stroke="#121212" stroke-width="1.4"/>
+<path d="M636.3,116.2 L640,108 L631.5,111.0" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="640" y="156" width="170" height="56" rx="8" fill="#FFFFFF" stroke="#121212" stroke-width="1.4"/>
+<text x="725.0" y="181" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#121212" text-anchor="middle">Dashboard</text>
+<text x="725.0" y="199" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="middle">04   Ctrl+2</text>
+<line x1="520" y1="218" x2="640" y2="184" stroke="#121212" stroke-width="1.4"/>
+<path d="M633.0,189.6 L640,184 L631.1,182.9" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="640" y="232" width="170" height="56" rx="8" fill="#FFFFFF" stroke="#121212" stroke-width="1.4"/>
+<text x="725.0" y="257" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#121212" text-anchor="middle">Activities</text>
+<text x="725.0" y="275" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="middle">05   Ctrl+3</text>
+<line x1="520" y1="218" x2="640" y2="260" stroke="#121212" stroke-width="1.4"/>
+<path d="M631.0,260.6 L640,260 L633.3,254.0" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="640" y="308" width="170" height="56" rx="8" fill="#FFFFFF" stroke="#121212" stroke-width="1.4"/>
+<text x="725.0" y="333" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#121212" text-anchor="middle">Goals</text>
+<text x="725.0" y="351" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="middle">07   Ctrl+4</text>
+<line x1="520" y1="218" x2="640" y2="336" stroke="#121212" stroke-width="1.4"/>
+<path d="M631.6,332.7 L640,336 L636.5,327.7" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="640" y="384" width="170" height="56" rx="8" fill="#FFFFFF" stroke="#121212" stroke-width="1.4"/>
+<text x="725.0" y="409" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#121212" text-anchor="middle">Categories</text>
+<text x="725.0" y="427" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="middle">08   Ctrl+5</text>
+<line x1="520" y1="218" x2="640" y2="412" stroke="#121212" stroke-width="1.4"/>
+<path d="M632.7,406.8 L640,412 L638.6,403.1" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="640" y="460" width="170" height="56" rx="8" fill="#FFFFFF" stroke="#121212" stroke-width="1.4"/>
+<text x="725.0" y="485" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#121212" text-anchor="middle">Settings</text>
+<text x="725.0" y="503" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="middle">09   Ctrl+,</text>
+<line x1="520" y1="218" x2="640" y2="488" stroke="#121212" stroke-width="1.4"/>
+<path d="M633.4,481.8 L640,488 L639.8,479.0" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="930" y="156" width="230" height="56" rx="8" fill="#FFFFFF" stroke="#121212" stroke-width="1.4"/>
+<text x="1045.0" y="181" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#121212" text-anchor="middle">Activity form (dialog)</text>
+<text x="1045.0" y="199" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="middle">06   New / Edit, Ctrl+N</text>
+<line x1="810" y1="108" x2="930" y2="176" stroke="#121212" stroke-width="1.4"/>
+<path d="M921.1,175.0 L930,176 L924.5,168.9" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="876.0" y="136.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">New activity</text>
+<line x1="810" y1="184" x2="930" y2="186" stroke="#121212" stroke-width="1.4"/>
+<path d="M921.7,189.4 L930,186 L921.8,182.4" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="810" y1="260" x2="930" y2="196" stroke="#121212" stroke-width="1.4"/>
+<path d="M924.3,203.0 L930,196 L921.0,196.8" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="876.0" y="222.0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">New / Edit</text>
+<rect x="930" y="320" width="230" height="56" rx="8" fill="#FFFFFF" stroke="#121212" stroke-width="1.4"/>
+<text x="1045.0" y="345" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#121212" text-anchor="middle">Confirmation dialogs</text>
+<text x="1045.0" y="363" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="middle">delete, remove sample data</text>
+<line x1="810" y1="260" x2="930" y2="340" stroke="#121212" stroke-width="1.4"/>
+<path d="M921.2,338.3 L930,340 L925.0,332.5" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="810" y1="336" x2="930" y2="352" stroke="#121212" stroke-width="1.4"/>
+<path d="M921.3,354.4 L930,352 L922.2,347.4" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="810" y1="412" x2="930" y2="360" stroke="#121212" stroke-width="1.4"/>
+<path d="M923.8,366.5 L930,360 L921.0,360.1" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M640,500 L36,500 L36,148" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="36" y1="148" x2="60" y2="148" stroke="#121212" stroke-width="1.4"/>
+<path d="M51.7,151.5 L60,148 L51.7,144.5" stroke="#121212" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300" y="492" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">Log out (sidebar or Settings) returns to Sign in</text>
+<circle cx="520" cy="190" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="520" y="194.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<circle cx="1160" cy="156" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="1160" y="160.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<circle cx="60" cy="110" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="60" y="114.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="20" y="634" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#121212">Notes</text>
+<circle cx="31" cy="652" r="9" fill="#121212"/>
+<text x="31" y="656" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="48" y="656" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">One window (MainFrame); after sign-in the shell shows one page at a time (CardLayout).</text>
+<circle cx="31" cy="674" r="9" fill="#121212"/>
+<text x="31" y="678" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="48" y="678" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Dialogs are modal; Esc cancels, and the form dialogs save with Ctrl+Enter.</text>
+<circle cx="31" cy="696" r="9" fill="#121212"/>
+<text x="31" y="700" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="48" y="700" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">The sign-in and registration forms swap inside the same window.</text>
+</svg>

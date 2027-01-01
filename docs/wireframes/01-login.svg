@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1000" viewBox="0 0 1240 1000">
+<title>Momentum wireframe: sign in</title>
+<rect x="0" y="0" width="1240" height="1000" fill="#FAFAFA"/>
+<text x="20" y="28" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#121212" text-anchor="start">Wireframe 01: Sign in</text>
+<text x="20" y="48" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Momentum wireframe, low fidelity. Grey bars stand for text; numbers refer to the notes below.</text>
+<rect x="20" y="64" width="1200" height="780" rx="8" fill="#FFFFFF" stroke="#121212" stroke-width="1.6"/>
+<line x1="20" y1="94" x2="1220" y2="94" stroke="#121212" stroke-width="1.2"/>
+<rect x="32" y="73" width="12" height="12" rx="3" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="52" y="84" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500" fill="#121212" text-anchor="start">Momentum</text>
+<text x="1204" y="84" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="500" fill="#737373" text-anchor="end">_   []   X</text>
+<rect x="21" y="95" width="380" height="748" rx="0" fill="#E5E5E5" stroke="#E5E5E5" stroke-width="1.2"/>
+<rect x="52" y="130" width="26" height="20" rx="4" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="86" y="146" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#121212" text-anchor="start">momentum</text>
+<rect x="52" y="622" width="12" height="18" rx="2" fill="#9E9E9E" stroke="none" stroke-width="1.2"/>
+<rect x="72" y="616" width="12" height="24" rx="2" fill="#9E9E9E" stroke="none" stroke-width="1.2"/>
+<rect x="92" y="618" width="12" height="22" rx="2" fill="#9E9E9E" stroke="none" stroke-width="1.2"/>
+<rect x="112" y="608" width="12" height="32" rx="2" fill="#9E9E9E" stroke="none" stroke-width="1.2"/>
+<rect x="132" y="602" width="12" height="38" rx="2" fill="#9E9E9E" stroke="none" stroke-width="1.2"/>
+<rect x="152" y="588" width="12" height="52" rx="2" fill="#9E9E9E" stroke="none" stroke-width="1.2"/>
+<rect x="172" y="570" width="12" height="70" rx="2" fill="#121212" stroke="none" stroke-width="1.2"/>
+<text x="52" y="690" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#121212" text-anchor="start">Build better days.</text>
+<text x="52" y="716" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#737373" text-anchor="start">Small actions. Meaningful progress.</text>
+<rect x="52" y="738" width="280" height="8" rx="4.0" fill="#D9D9D9"/>
+<rect x="52" y="756" width="220" height="8" rx="4.0" fill="#D9D9D9"/>
+<circle cx="380" cy="120" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="380" y="124.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="620" y="340" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#121212" text-anchor="start">Welcome back</text>
+<text x="620" y="364" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Sign in to continue building momentum.</text>
+<text x="620" y="402" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#121212" text-anchor="start">Username</text>
+<rect x="620" y="410" width="360" height="34" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="632" y="431.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Your username</text>
+<text x="620" y="472" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#121212" text-anchor="start">Password</text>
+<rect x="620" y="480" width="360" height="34" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="632" y="501.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Your password</text>
+<text x="968" y="501.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="end">(eye)</text>
+<rect x="620" y="540" width="360" height="40" rx="6" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="800.0" y="564.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#FFFFFF" text-anchor="middle">Sign in</text>
+<text x="620" y="606" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">New to Momentum?  Create an account</text>
+<circle cx="1000" cy="427" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="1000" y="431.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<circle cx="1000" cy="497" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="1000" y="501.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<circle cx="1000" cy="560" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="1000" y="564.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<circle cx="1000" cy="602" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="1000" y="606.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="20" y="874" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#121212">Notes</text>
+<circle cx="31" cy="892" r="9" fill="#121212"/>
+<text x="31" y="896" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="48" y="896" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Brand panel: supplied logo, tagline and a rising-bars motif. Hidden when the window is narrow.</text>
+<circle cx="31" cy="914" r="9" fill="#121212"/>
+<text x="31" y="918" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="48" y="918" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Username is remembered from the last sign-in on this computer.</text>
+<circle cx="31" cy="936" r="9" fill="#121212"/>
+<text x="31" y="940" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="48" y="940" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Show/hide password. A wrong password or unknown user gives one shared message.</text>
+<circle cx="31" cy="958" r="9" fill="#121212"/>
+<text x="31" y="962" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="48" y="962" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Enter in the password field signs in. Hashing runs in the background, so the window stays responsive.</text>
+<circle cx="31" cy="980" r="9" fill="#121212"/>
+<text x="31" y="984" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="48" y="984" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Switches to the registration form in the same window.</text>
+</svg>

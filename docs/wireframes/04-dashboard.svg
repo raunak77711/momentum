@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1462" viewBox="0 0 1240 1462">
+<title>Momentum wireframe: Dashboard</title>
+<rect x="0" y="0" width="1240" height="1462" fill="#FAFAFA"/>
+<text x="20" y="28" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#121212" text-anchor="start">Wireframe 04: Dashboard (whole page; the window scrolls)</text>
+<text x="20" y="48" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Momentum wireframe, low fidelity. Grey bars stand for text; numbers refer to the notes below.</text>
+<rect x="20" y="64" width="1200" height="1220" rx="8" fill="#FFFFFF" stroke="#121212" stroke-width="1.6"/>
+<line x1="20" y1="94" x2="1220" y2="94" stroke="#121212" stroke-width="1.2"/>
+<rect x="32" y="73" width="12" height="12" rx="3" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="52" y="84" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500" fill="#121212" text-anchor="start">Momentum - Display name</text>
+<text x="1204" y="84" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="500" fill="#737373" text-anchor="end">_   []   X</text>
+<rect x="21" y="95" width="200" height="1188" rx="0" fill="#F5F5F5" stroke="#F5F5F5" stroke-width="1.2"/>
+<line x1="221" y1="95" x2="221" y2="1283" stroke="#BDBDBD" stroke-width="1.2"/>
+<rect x="41" y="117" width="26" height="20" rx="4" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="75" y="133" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#121212" text-anchor="start">momentum</text>
+<rect x="47" y="175" width="12" height="12" rx="3" fill="none" stroke="#737373" stroke-width="1.2"/>
+<text x="69" y="186" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#737373" text-anchor="start">Home</text>
+<rect x="33" y="205" width="176" height="32" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<rect x="47" y="215" width="12" height="12" rx="3" fill="none" stroke="#737373" stroke-width="1.2"/>
+<text x="69" y="226" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#121212" text-anchor="start">Dashboard</text>
+<rect x="47" y="255" width="12" height="12" rx="3" fill="none" stroke="#737373" stroke-width="1.2"/>
+<text x="69" y="266" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#737373" text-anchor="start">Activities</text>
+<rect x="47" y="295" width="12" height="12" rx="3" fill="none" stroke="#737373" stroke-width="1.2"/>
+<text x="69" y="306" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#737373" text-anchor="start">Goals</text>
+<rect x="47" y="335" width="12" height="12" rx="3" fill="none" stroke="#737373" stroke-width="1.2"/>
+<text x="69" y="346" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#737373" text-anchor="start">Categories</text>
+<rect x="47" y="1183" width="12" height="12" rx="3" fill="none" stroke="#737373" stroke-width="1.2"/>
+<text x="69" y="1194" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#737373" text-anchor="start">Settings</text>
+<line x1="33" y1="1217" x2="209" y2="1217" stroke="#BDBDBD" stroke-width="1.2"/>
+<circle cx="55" cy="1249" r="16" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="55" y="1253.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">AS</text>
+<text x="79" y="1245" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#121212" text-anchor="start">Display name</text>
+<text x="79" y="1261" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">@username</text>
+<text x="207" y="1254" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#737373" text-anchor="end">[-&gt;</text>
+<text x="252" y="146" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#121212" text-anchor="start">Dashboard</text>
+<text x="252" y="170" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Calculated from your N stored records - Week: Mon - Sun - Month: December 2026</text>
+<rect x="950" y="124" width="80" height="34" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="990.0" y="145.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#121212" text-anchor="middle">&lt;- Undo</text>
+<rect x="1040" y="124" width="150" height="34" rx="6" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="1115.0" y="145.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#FFFFFF" text-anchor="middle">+ New activity</text>
+<rect x="252.0" y="196" width="225.0" height="110" rx="10" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="270.0" y="224" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Total activities</text>
+<text x="270.0" y="258" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="600" fill="#121212" text-anchor="start">10</text>
+<text x="270.0" y="284" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">All activity records</text>
+<rect x="493.0" y="196" width="225.0" height="110" rx="10" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="511.0" y="224" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Completed</text>
+<text x="511.0" y="258" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="600" fill="#121212" text-anchor="start">7</text>
+<text x="511.0" y="284" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">70% of all records</text>
+<rect x="734.0" y="196" width="225.0" height="110" rx="10" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="752.0" y="224" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Pending</text>
+<text x="752.0" y="258" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="600" fill="#121212" text-anchor="start">3</text>
+<text x="752.0" y="284" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">2 planned - 1 in progress</text>
+<rect x="975.0" y="196" width="225.0" height="110" rx="10" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="993.0" y="224" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Completion rate</text>
+<text x="993.0" y="258" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="600" fill="#121212" text-anchor="start">70%</text>
+<rect x="993.0" y="270" width="189.0" height="6" rx="3.0" fill="#D9D9D9"/>
+<rect x="993.0" y="270" width="85.05" height="6" rx="3.0" fill="#121212"/>
+<text x="993.0" y="294" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">7 of 10 completed</text>
+<rect x="252.0" y="322" width="225.0" height="110" rx="10" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="270.0" y="350" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Total completed time</text>
+<text x="270.0" y="384" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="600" fill="#121212" text-anchor="start">5h 20m</text>
+<text x="270.0" y="410" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">All completed activities</text>
+<rect x="493.0" y="322" width="225.0" height="110" rx="10" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="511.0" y="350" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">This week</text>
+<text x="511.0" y="384" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="600" fill="#121212" text-anchor="start">2h</text>
+<text x="511.0" y="410" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">Mon - Sun</text>
+<rect x="734.0" y="322" width="225.0" height="110" rx="10" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="752.0" y="350" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">This month</text>
+<text x="752.0" y="384" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="600" fill="#121212" text-anchor="start">5h 20m</text>
+<text x="752.0" y="410" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">December 2026</text>
+<rect x="975.0" y="322" width="225.0" height="110" rx="10" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="993.0" y="350" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="start">Active goals</text>
+<text x="993.0" y="384" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="600" fill="#121212" text-anchor="start">2</text>
+<text x="993.0" y="410" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">0 completed - 2 in total</text>
+<circle cx="256" cy="200" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="256" y="204.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<circle cx="726.0" cy="326" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="726.0" y="330.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<rect x="252" y="464" width="600" height="330" rx="10" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="272" y="496" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="#121212" text-anchor="start">Productive time</text>
+<rect x="632" y="478" width="212" height="32" rx="7" fill="#F5F5F5" stroke="#F5F5F5" stroke-width="1.2"/>
+<rect x="636" y="481" width="62" height="26" rx="5" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="667.0" y="498.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#121212" text-anchor="middle">Days</text>
+<text x="733.0" y="498.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="middle">Weeks</text>
+<text x="804.0" y="498.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="middle">Months</text>
+<line x1="302" y1="744" x2="832" y2="744" stroke="#BDBDBD" stroke-width="1.2"/>
+<line x1="302" y1="684" x2="832" y2="684" stroke="#EEEEEE" stroke-width="1.2"/>
+<line x1="302" y1="624" x2="832" y2="624" stroke="#EEEEEE" stroke-width="1.2"/>
+<line x1="302" y1="564" x2="832" y2="564" stroke="#EEEEEE" stroke-width="1.2"/>
+<rect x="330" y="756" width="30" height="7" rx="3.5" fill="#D9D9D9"/>
+<rect x="402" y="756" width="30" height="7" rx="3.5" fill="#D9D9D9"/>
+<rect x="476" y="654" width="26" height="90" rx="3" fill="#D9D9D9" stroke="none" stroke-width="1.2"/>
+<rect x="474" y="756" width="30" height="7" rx="3.5" fill="#D9D9D9"/>
+<rect x="546" y="756" width="30" height="7" rx="3.5" fill="#D9D9D9"/>
+<rect x="620" y="624" width="26" height="120" rx="3" fill="#D9D9D9" stroke="none" stroke-width="1.2"/>
+<rect x="618" y="756" width="30" height="7" rx="3.5" fill="#D9D9D9"/>
+<rect x="692" y="574" width="26" height="170" rx="3" fill="#D9D9D9" stroke="none" stroke-width="1.2"/>
+<rect x="690" y="756" width="30" height="7" rx="3.5" fill="#D9D9D9"/>
+<rect x="764" y="684" width="26" height="60" rx="3" fill="#121212" stroke="none" stroke-width="1.2"/>
+<rect x="762" y="756" width="30" height="7" rx="3.5" fill="#D9D9D9"/>
+<text x="272" y="782" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">Completed time per day - last 7 days</text>
+<circle cx="852" cy="464" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="852" y="468.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<rect x="868" y="464" width="332" height="150" rx="10" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="888" y="496" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="#121212" text-anchor="start">Status distribution</text>
+<rect x="888" y="520" width="180" height="24" rx="3" fill="#121212" stroke="none" stroke-width="1.2"/>
+<rect x="1070" y="520" width="26" height="24" rx="3" fill="#9E9E9E" stroke="none" stroke-width="1.2"/>
+<rect x="1098" y="520" width="82" height="24" rx="3" fill="#D9D9D9" stroke="none" stroke-width="1.2"/>
+<text x="888" y="570" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#737373" text-anchor="start">Completed 7    In Progress 1    Planned 2</text>
+<circle cx="1200" cy="464" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="1200" y="468.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<rect x="868" y="630" width="332" height="164" rx="10" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="888" y="662" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="#121212" text-anchor="start">Goal progress</text>
+<text x="1180" y="662" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="end">All goals</text>
+<rect x="888" y="678" width="180" height="10" rx="5.0" fill="#BDBDBD"/>
+<rect x="888" y="698" width="292" height="6" rx="3.0" fill="#D9D9D9"/>
+<rect x="888" y="698" width="116.80000000000001" height="6" rx="3.0" fill="#121212"/>
+<rect x="888" y="732" width="180" height="10" rx="5.0" fill="#BDBDBD"/>
+<rect x="888" y="752" width="292" height="6" rx="3.0" fill="#D9D9D9"/>
+<rect x="888" y="752" width="96.36" height="6" rx="3.0" fill="#121212"/>
+<rect x="252" y="810" width="400" height="290" rx="10" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="272" y="842" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="#121212" text-anchor="start">Activities by category</text>
+<text x="632" y="842" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#737373" text-anchor="end">Number of records</text>
+<rect x="272" y="870" width="110" height="9" rx="4.5" fill="#BDBDBD"/>
+<rect x="402" y="870" width="200" height="10" rx="5.0" fill="#121212"/>
+<rect x="272" y="906" width="110" height="9" rx="4.5" fill="#BDBDBD"/>
+<rect x="402" y="906" width="132.0" height="10" rx="5.0" fill="#121212"/>
+<rect x="272" y="942" width="110" height="9" rx="4.5" fill="#BDBDBD"/>
+<rect x="402" y="942" width="132.0" height="10" rx="5.0" fill="#121212"/>
+<rect x="272" y="978" width="110" height="9" rx="4.5" fill="#BDBDBD"/>
+<rect x="402" y="978" width="66.0" height="10" rx="5.0" fill="#121212"/>
+<rect x="272" y="1014" width="110" height="9" rx="4.5" fill="#BDBDBD"/>
+<rect x="402" y="1014" width="66.0" height="10" rx="5.0" fill="#121212"/>
+<rect x="272" y="1050" width="110" height="9" rx="4.5" fill="#BDBDBD"/>
+<rect x="402" y="1050" width="66.0" height="10" rx="5.0" fill="#121212"/>
+<circle cx="652" cy="810" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="652" y="814.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<rect x="668" y="810" width="532" height="290" rx="10" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="688" y="842" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="#121212" text-anchor="start">Recently added</text>
+<rect x="1070" y="824" width="30" height="30" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="1085" y="843.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#737373" text-anchor="middle">view</text>
+<rect x="1106" y="824" width="30" height="30" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="1121" y="843.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#737373" text-anchor="middle">edit</text>
+<rect x="1142" y="824" width="30" height="30" rx="6" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="1157" y="843.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#737373" text-anchor="middle">del</text>
+<line x1="684" y1="900" x2="1184" y2="900" stroke="#BDBDBD" stroke-width="1.2"/>
+<text x="696" y="888" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#737373" text-anchor="start">Title</text>
+<text x="886" y="888" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#737373" text-anchor="start">Category</text>
+<text x="996" y="888" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#737373" text-anchor="start">Date</text>
+<text x="1172" y="888" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#737373" text-anchor="end">Status</text>
+<rect x="696" y="914.0" width="30" height="8" rx="4.0" fill="#E5E5E5"/>
+<rect x="886" y="914.0" width="86" height="8" rx="4.0" fill="#D9D9D9"/>
+<rect x="996" y="914.0" width="66" height="8" rx="4.0" fill="#D9D9D9"/>
+<rect x="1092" y="914.0" width="80" height="8" rx="4.0" fill="#D9D9D9"/>
+<line x1="684" y1="936" x2="1184" y2="936" stroke="#E5E5E5" stroke-width="1.2"/>
+<rect x="696" y="950.0" width="30" height="8" rx="4.0" fill="#E5E5E5"/>
+<rect x="886" y="950.0" width="86" height="8" rx="4.0" fill="#D9D9D9"/>
+<rect x="996" y="950.0" width="66" height="8" rx="4.0" fill="#D9D9D9"/>
+<rect x="1092" y="950.0" width="80" height="8" rx="4.0" fill="#D9D9D9"/>
+<line x1="684" y1="972" x2="1184" y2="972" stroke="#E5E5E5" stroke-width="1.2"/>
+<rect x="696" y="986.0" width="30" height="8" rx="4.0" fill="#E5E5E5"/>
+<rect x="886" y="986.0" width="86" height="8" rx="4.0" fill="#D9D9D9"/>
+<rect x="996" y="986.0" width="66" height="8" rx="4.0" fill="#D9D9D9"/>
+<rect x="1092" y="986.0" width="80" height="8" rx="4.0" fill="#D9D9D9"/>
+<line x1="684" y1="1008" x2="1184" y2="1008" stroke="#E5E5E5" stroke-width="1.2"/>
+<rect x="696" y="1022.0" width="30" height="8" rx="4.0" fill="#E5E5E5"/>
+<rect x="886" y="1022.0" width="86" height="8" rx="4.0" fill="#D9D9D9"/>
+<rect x="996" y="1022.0" width="66" height="8" rx="4.0" fill="#D9D9D9"/>
+<rect x="1092" y="1022.0" width="80" height="8" rx="4.0" fill="#D9D9D9"/>
+<line x1="684" y1="1044" x2="1184" y2="1044" stroke="#E5E5E5" stroke-width="1.2"/>
+<rect x="696" y="1058.0" width="30" height="8" rx="4.0" fill="#E5E5E5"/>
+<rect x="886" y="1058.0" width="86" height="8" rx="4.0" fill="#D9D9D9"/>
+<rect x="996" y="1058.0" width="66" height="8" rx="4.0" fill="#D9D9D9"/>
+<rect x="1092" y="1058.0" width="80" height="8" rx="4.0" fill="#D9D9D9"/>
+<line x1="684" y1="1080" x2="1184" y2="1080" stroke="#E5E5E5" stroke-width="1.2"/>
+<circle cx="1200" cy="810" r="11" fill="#121212" stroke="#121212" stroke-width="1.2"/>
+<text x="1200" y="814.5" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="20" y="1314" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#121212">Notes</text>
+<circle cx="31" cy="1332" r="9" fill="#121212"/>
+<text x="31" y="1336" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="48" y="1336" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Eight KPI tiles; every value is calculated from the stored records (no fixed numbers).</text>
+<circle cx="31" cy="1354" r="9" fill="#121212"/>
+<text x="31" y="1358" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="48" y="1358" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Week = Monday to Sunday; month = calendar month. Only completed time counts.</text>
+<circle cx="31" cy="1376" r="9" fill="#121212"/>
+<text x="31" y="1380" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="48" y="1380" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Bar chart (Java2D) with Days / Weeks / Months; the current period is dark; tooltips on hover.</text>
+<circle cx="31" cy="1398" r="9" fill="#121212"/>
+<text x="31" y="1402" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="48" y="1402" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Status bar with a legend that always names each status (colour is never the only cue).</text>
+<circle cx="31" cy="1420" r="9" fill="#121212"/>
+<text x="31" y="1424" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="48" y="1424" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">Category distribution as ranked bars, largest first.</text>
+<circle cx="31" cy="1442" r="9" fill="#121212"/>
+<text x="31" y="1446" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="48" y="1446" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#121212">The Queue's five newest records; view, edit and delete (with confirmation) the selected row.</text>
+</svg>

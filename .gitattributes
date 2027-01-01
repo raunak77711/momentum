@@ -1,0 +1,17 @@
+# Normalise line endings in the repository; check out with the platform's native endings
+* text=auto
+
+*.java    text diff=java
+*.xml     text
+*.md      text
+*.properties text
+*.csv     text eol=lf
+
+# Binary files: never touch their bytes
+*.png binary
+*.jpg binary
+*.ico binary
+*.jar binary
+*.otf binary
+*.ttf binary
+*.pdf binary

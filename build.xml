@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Momentum - Build better days.
+    Apache Ant build for the CS5003NI coursework application.
+
+    Main targets (run from the project root, e.g. in the VS Code terminal):
+      ant clean        delete build/ and dist/
+      ant compile      compile src/ and copy resources/ into build/classes
+      ant run          compile and start the application
+      ant test         compile and run every JUnit test in test/
+      ant jar          build dist/Momentum.jar (self-contained, double-clickable)
+    Extra targets:
+      ant benchmark    measure merge sort, binary search and linear search (100 / 1,000 / 10,000 records)
+      ant screenshots  render every screen to docs/screenshots (light and dark)
+      ant ui-test      drive the user workspace and the Admin Console and record the results
+      ant test-report  run the tests and write docs/testing/automated-test-results.md
+
+    Java: developed on JDK 21, compiled with release=17 so the jar also runs on
+    lab machines that only have Java 17 (see docs/development/build-and-environment.md).
+-->
+<project name="Momentum" default="jar" basedir=".">
+    <description>Momentum: personal productivity desktop application (Java Swing, MVC)</description>
+
+    <property name="app.version"      value="1.1.0"/>
+    <property name="java.release"     value="17"/>
+    <property name="main.class"       value="momentum.Main"/>
+
+    <property name="src.dir"          location="src"/>
+    <property name="test.dir"         location="test"/>
+    <property name="resources.dir"    location="resources"/>
+    <property name="lib.dir"          location="lib"/>
+    <property name="test.lib.dir"     location="lib/test"/>
+    <property name="build.dir"        location="build"/>
+    <property name="classes.dir"      location="${build.dir}/classes"/>
+    <property name="test.classes.dir" location="${build.dir}/test-classes"/>
+    <property name="reports.dir"      location="${build.dir}/test-reports"/>
+    <property name="dist.dir"         location="dist"/>
+    <property name="jar.file"         location="${dist.dir}/Momentum.jar"/>
+    <property name="junit.jar"        location="${test.lib.dir}/junit-platform-console-standalone-6.1.3.jar"/>
+
+    <!-- Runtime libraries (FlatLaf look and feel + bundled Inter font) -->
+    <path id="lib.classpath">
+        <fileset dir="${lib.dir}" includes="*.jar"/>
+    </path>
+
+    <path id="runtime.classpath">
+        <pathelement location="${classes.dir}"/>
+        <path refid="lib.classpath"/>
+    </path>
+
+    <path id="test.classpath">
+        <pathelement location="${test.classes.dir}"/>
+        <path refid="runtime.classpath"/>
+        <pathelement location="${junit.jar}"/>
+    </path>
+
+    <target name="clean" description="Delete all build output">
+        <delete dir="${build.dir}"/>
+        <delete dir="${dist.dir}"/>
+    </target>
+
+    <target name="compile" description="Compile the application">
+        <mkdir dir="${classes.dir}"/>
+        <javac srcdir="${src.dir}" destdir="${classes.dir}" release="${java.release}"
+               encoding="UTF-8" includeantruntime="false" debug="true">
+            <classpath refid="lib.classpath"/>
+            <compilerarg value="-Xlint:unchecked"/>
+            <compilerarg value="-Xlint:deprecation"/>
+        </javac>
+        <!-- images, icons and theme files are loaded from the classpath -->
+        <copy todir="${classes.dir}">
+            <fileset dir="${resources.dir}" excludes="**/README.md,images/momentum-logo-source.png"/>
+        </copy>
+    </target>
+
+    <target name="run" depends="compile" description="Start Momentum">
+        <java classname="${main.class}" fork="true" dir="${basedir}" failonerror="true">
+            <classpath refid="runtime.classpath"/>
+        </java>
+    </target>
+
+    <target name="compile-tests" depends="compile">
+        <mkdir dir="${test.classes.dir}"/>
+        <javac srcdir="${test.dir}" destdir="${test.classes.dir}" release="${java.release}"
+               encoding="UTF-8" includeantruntime="false" debug="true">
+            <classpath refid="test.classpath"/>
+            <compilerarg value="-Xlint:unchecked"/>
+        </javac>
+    </target>
+
+    <target name="test" depends="compile-tests" description="Run all automated tests">
+        <mkdir dir="${reports.dir}"/>
+        <pathconvert property="test.run.classpath" refid="test.classpath"/>
+        <!-- The JUnit console launcher returns a non-zero exit code when any test fails -->
+        <java jar="${junit.jar}" fork="true" dir="${basedir}" failonerror="true">
+            <jvmarg value="-Djava.awt.headless=true"/>
+            <jvmarg value="-Dfile.encoding=UTF-8"/>
+            <arg value="execute"/>
+            <arg value="--class-path"/>
+            <arg value="${test.run.classpath}"/>
+            <arg value="--scan-class-path"/>
+            <arg value="${test.classes.dir}"/>
+            <arg value="--disable-banner"/>
+            <arg value="--details=tree"/>
+            <arg value="--details-theme=ascii"/>
+            <arg value="--reports-dir"/>
+            <arg value="${reports.dir}"/>
+        </java>
+    </target>
+
+    <target name="test-report" depends="test" description="Write the automated test results table from the JUnit XML report">
+        <java classname="momentum.tools.TestReportTool" fork="true" dir="${basedir}" failonerror="true">
+            <classpath refid="test.classpath"/>
+            <arg value="${reports.dir}"/>
+            <arg value="docs/testing/automated-test-results.md"/>
+        </java>
+    </target>
+
+    <target name="benchmark" depends="compile-tests" description="Measure sorting and searching performance">
+        <java classname="momentum.tools.PerformanceBenchmark" fork="true" dir="${basedir}" failonerror="true">
+            <classpath refid="test.classpath"/>
+            <jvmarg value="-Xms256m"/>
+            <arg value="docs/testing/performance-results.md"/>
+        </java>
+    </target>
+
+    <!-- The user workspace and the Admin Console are captured and checked by separate tools.
+         Each has its own process and its own temporary data folder, so both can run at the same time. -->
+    <target name="screenshots" depends="compile-tests" description="Render every screen to docs/screenshots">
+        <parallel>
+            <java classname="momentum.tools.ScreenshotTool" fork="true" dir="${basedir}" failonerror="true">
+                <classpath refid="test.classpath"/>
+                <arg value="docs/screenshots"/>
+            </java>
+            <java classname="momentum.tools.AdminScreenshotTool" fork="true" dir="${basedir}" failonerror="true">
+                <classpath refid="test.classpath"/>
+                <arg value="docs/screenshots"/>
+            </java>
+        </parallel>
+    </target>
+
+    <target name="ui-test" depends="compile-tests" description="Drive the real interface and record the results">
+        <parallel>
+            <java classname="momentum.tools.UiWalkthrough" fork="true" dir="${basedir}" failonerror="false"
+                  resultproperty="ui.test.result">
+                <classpath refid="test.classpath"/>
+                <arg value="docs/testing/ui-walkthrough-results.md"/>
+            </java>
+            <java classname="momentum.tools.AdminWalkthrough" fork="true" dir="${basedir}" failonerror="false"
+                  resultproperty="admin.ui.test.result">
+                <classpath refid="test.classpath"/>
+                <arg value="docs/testing/admin-ui-walkthrough-results.md"/>
+            </java>
+        </parallel>
+        <fail message="Some UI checks failed: see ui-walkthrough-results.md and admin-ui-walkthrough-results.md in docs/testing">
+            <condition>
+                <not>
+                    <and>
+                        <equals arg1="${ui.test.result}" arg2="0"/>
+                        <equals arg1="${admin.ui.test.result}" arg2="0"/>
+                    </and>
+                </not>
+            </condition>
+        </fail>
+    </target>
+
+    <!-- Always a clean build: javac copies static final constants into the classes that use them,
+         so an incremental build could ship a stale value. -->
+    <target name="jar" depends="clean,compile" description="Build the distributable dist/Momentum.jar (clean build)">
+        <mkdir dir="${dist.dir}"/>
+        <tstamp><format property="build.time" pattern="yyyy-MM-dd HH:mm"/></tstamp>
+        <jar destfile="${jar.file}" duplicate="preserve">
+            <fileset dir="${classes.dir}"/>
+            <!-- Licences of the bundled libraries travel inside the jar (JUnit is only used for tests) -->
+            <zipfileset dir="${lib.dir}/licenses" prefix="META-INF/licenses" excludes="junit-*"/>
+            <!-- Merge the dependency jars so one file is enough on a second PC.
+                 Their own manifests and same-named LICENSE files are left out:
+                 the licences are copied above under distinct names. -->
+            <zipfileset src="${lib.dir}/flatlaf-3.8.jar"
+                        excludes="META-INF/MANIFEST.MF,META-INF/LICENSE"/>
+            <zipfileset src="${lib.dir}/flatlaf-fonts-inter-4.1.jar"
+                        excludes="META-INF/MANIFEST.MF,META-INF/LICENSE"/>
+            <manifest>
+                <attribute name="Main-Class" value="${main.class}"/>
+                <!-- FlatLaf ships Java 9+ classes under META-INF/versions -->
+                <attribute name="Multi-Release" value="true"/>
+                <attribute name="Implementation-Title" value="Momentum"/>
+                <attribute name="Implementation-Version" value="${app.version}"/>
+                <attribute name="Built-Date" value="${build.time}"/>
+                <attribute name="Build-Jdk-Release" value="${java.release}"/>
+            </manifest>
+        </jar>
+        <echo message="Built ${jar.file}. Start it with: java -jar dist/Momentum.jar"/>
+    </target>
+</project>

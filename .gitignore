@@ -1,0 +1,21 @@
+# Build output (recreated by Ant)
+build/
+dist/
+*.class
+
+# Private user data: accounts, password hashes and personal records
+data/*
+!data/README.md
+
+# Editor and operating system files
+.vscode/
+.idea/
+*.iml
+*.log
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Coursework brief and other documents that are not part of the project
+*.pdf
